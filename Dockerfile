@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # YAAW is unmaintained (last commit 2020), so pin the commit for reproducible builds.
 # Bump manually: https://github.com/binux/yaaw/commits/master
